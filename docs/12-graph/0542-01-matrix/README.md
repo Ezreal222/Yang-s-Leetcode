@@ -259,6 +259,6 @@
 - [1020. Number of Enclaves](../1020-number-of-enclaves/README.md) — 边界 BFS 排除
 - 0286\. Walls and Gates (待补) — 直接同款, 多源 BFS 求距离
 - 1162\. As Far from Land as Possible (待补) — 多源 BFS 找最远岛
-- 1091\. Shortest Path in Binary Matrix (待补) — BFS 求 8 方向最短路
+- [1091. Shortest Path in Binary Matrix](../1091-shortest-path-in-binary-matrix/README.md) — BFS 求 8 方向最短路
 - 0317\. Shortest Distance from All Buildings (待补) — 每栋楼 BFS 汇总
 - 0934\. Shortest Bridge (待补) — 两岛间最短桥, BFS

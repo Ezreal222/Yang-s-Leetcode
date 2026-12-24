@@ -28,3 +28,4 @@
 | 0525 | [Contiguous Array / 连续数组](./0525-contiguous-array/README.md) | Medium | ✅ | ☐ ☐ ☐ |
 | 1248 | [Count Number of Nice Subarrays / 统计「优美子数组」](./1248-count-number-of-nice-subarrays/README.md) | Medium | ✅ | ☐ ☐ ☐ |
 | 0442 | [Find All Duplicates in an Array / 数组中重复的数据](./0442-find-all-duplicates-in-an-array/README.md) (负号标记, O(1) 空间) | Medium | ✅ | ☐ ☐ ☐ |
+| 4149 | [Sum of Subarray Extremum Ratios III / 子数组极值比之和 III](./4149-sum-of-subarray-extremum-ratios-iii/README.md) (比值只有 0/1 → 数全等段) | Medium | ✅ | ☐ ☐ ☐ |

@@ -236,4 +236,4 @@
 - [0752. Open the Lock](../0752-open-the-lock/README.md) — 状态空间 BFS, 4 位转盘 + deadends, 同款最直接
 - 0433\. Minimum Genetic Mutation (待补) — 0127 的小号版本
 - 0854\. K-Similar Strings (待补) — 字符串交换状态 BFS
-- 1091\. Shortest Path in Binary Matrix (待补) — 8 方向网格 BFS
+- [1091. Shortest Path in Binary Matrix](../1091-shortest-path-in-binary-matrix/README.md) — 8 方向网格 BFS

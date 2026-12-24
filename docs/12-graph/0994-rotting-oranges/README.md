@@ -250,5 +250,5 @@
 - [1020. Number of Enclaves](../1020-number-of-enclaves/README.md) — 网格 DFS
 - 0286\. Walls and Gates (待补) — 多源 BFS 同款
 - 0542\. 01 Matrix (待补) — 多源 BFS 求最近 0
-- 1091\. Shortest Path in Binary Matrix (待补) — 8-邻 BFS
+- [1091. Shortest Path in Binary Matrix](../1091-shortest-path-in-binary-matrix/README.md) — 8-邻 BFS
 - 0815\. Bus Routes (待补) — BFS 变体, 站 + 线路

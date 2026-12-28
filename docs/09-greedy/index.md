@@ -34,3 +34,4 @@
 | 0057 | [Insert Interval / 插入区间](./0057-insert-interval/README.md) (3-phase sweep) | Medium | ✅ | ☐ ☐ ☐ |
 | 0986 | [Interval List Intersections / 区间列表的交集](./0986-interval-list-intersections/README.md) (双指针 max/min) | Medium | ✅ | ☐ ☐ ☐ |
 | 0918 | [Maximum Sum Circular Subarray / 环形子数组的最大和](./0918-maximum-sum-circular-subarray/README.md) (双 Kadane + 补集招) | Medium | ✅ | ☐ ☐ ☐ |
+| 4154 | [Permutation Difference Between Two Strings II / 两个字符串的排列差 II](./4154-permutation-difference-between-two-strings-ii/README.md) (同字母第 k 次配第 k 次) | Medium | ✅ | ☐ ☐ ☐ |
